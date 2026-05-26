@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[28213,["/propozice-stavos-next/_next/static/chunks/0bil9llqd2cq8.js","/propozice-stavos-next/_next/static/chunks/17q6ron_9pl7y.js"],"ViewportBoundary"]
+3:I[28213,["/propozice-stavos-next/_next/static/chunks/0bil9llqd2cq8.js","/propozice-stavos-next/_next/static/chunks/17q6ron_9pl7y.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"STAVOS Chlumec n. Cidl. — Plastové ploty, lisovna, stavby od 1995"}],["$","meta","1",{"name":"description","content":"STAVOS Chlumec n. Cidl. s.r.o. (IČO 62062697) — od ledna 1995 dodáváme plastové ploty, vstřikování termoplastů a kompletní stavební práce z Chlumce nad Cidlinou. 35 zaměstnanců, 6 vstřikovacích lisů, třísměnný provoz."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"tMbaHG6NpZc0YbKKryXi4"}
